@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, "Segoe UI", Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #f8f7ff 0%, #f4f8ff 100%);
+  color: #1e1b4b;
+}
+
+body.dark {
+  background: linear-gradient(180deg, #09090f 0%, #0f1222 100%);
+  color: #e2e8f0;
+}
